@@ -1,0 +1,7 @@
+*.env
+*.log
+*.db
+*.json
+*.key
+*.conf
+__pycache__/
