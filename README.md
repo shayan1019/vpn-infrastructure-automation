@@ -32,6 +32,10 @@ Read [engineering decisions](docs/engineering-decisions.md) and [security bounda
 
 No server addresses, domains, customer records, keys, UUIDs, configurations, routes, deployment scripts, backups, or operational instructions are published here. The examples are conceptual and cannot provision an infrastructure system.
 
+## Visual overview
+
+![Infrastructure automation workflow](assets/infra-automation-workflow.png)
+
 ## Demo and screenshots
 
 No screenshots are included because any realistic dashboard or configuration view would risk exposing operational data. See `examples/provisioning-flow.md` for a deliberately abstract workflow.
