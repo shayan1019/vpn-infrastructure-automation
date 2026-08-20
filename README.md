@@ -34,6 +34,8 @@ No server addresses, domains, customer records, keys, UUIDs, configurations, rou
 
 ## Visual overview
 
+![Infrastructure Automation](assets/infra-automation-hero.png)
+
 ![Infrastructure automation workflow](assets/infra-automation-workflow.png)
 
 ## Demo and screenshots
